@@ -7,6 +7,7 @@ import jakarta.validation.Valid;
 
 @RestController
 @RequestMapping("/api/productos")
+@CrossOrigin(origins = "http://localhost:4200")
 public class ProductoController {
 
     private final ProductoService service;
