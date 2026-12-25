@@ -29,3 +29,707 @@
 2026.12.25 10:48:49 INFO  Memory monitor stopped
 2026.12.25 10:48:49 INFO  shutting down Metals
 2026.12.25 10:48:49 INFO  Exiting server
+2026.12.25 11:51:36 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\USUARIO\Desktop\inventario_crud' for client Visual Studio Code 1.151.1.
+2026.12.25 11:51:36 INFO  Memory monitor started
+2026.12.25 11:51:36 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.25 11:51:37 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:51:37 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:51:37 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:51:37 INFO  skipping build import with status 'Dismissed'
+2026.12.25 11:51:37 WARN  no build target for: C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java
+2026.12.25 11:51:37 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:51:37 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:52:48 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:53:04 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:27 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:34 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:34 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:54:34 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:35 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:54:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:54 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:54 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:54 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:54 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:54:54 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:54 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:55 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:54 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:55 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:55 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:55 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:55 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:54:55 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:56 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:56 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:54:56 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:58 WARN  no build target for: C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java
+2026.12.25 11:54:58 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:58 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:58 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:54:58 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:58 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:59 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:54:59 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:59 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:59 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:59 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:00 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:59 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:59 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:00 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:54:59 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:00 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:04 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:04 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:04 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:04 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:06 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:06 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:06 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:06 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:06 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:06 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:06 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:06 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:06 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:07 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:07 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:07 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:09 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:09 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+dic. 25, 2026 11:55:10 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 116
+2026.12.25 11:55:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:09 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:10 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:11 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:11 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:11 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:12 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:12 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:12 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:12 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:12 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:12 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:12 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:12 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:13 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:13 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:13 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:13 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:13 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:13 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:14 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:16 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:16 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:16 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:16 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:16 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:16 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:16 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:43 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:43 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:43 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:49 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:49 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:49 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:51 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:51 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:55:51 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:53 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:53 WARN  no build target for: C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java
+2026.12.25 11:55:53 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:55:53 INFO  Created report: Optional[file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java]
+2026.12.25 11:55:53 INFO  empty definition using pc, found symbol in pc: _empty_/GeneratedValue#strategy# (full report at: "C:\Users\USUARIO\Desktop\inventario_crud\.metals\.reports\metals-full\2026-12-25\r_empty-definition_11-55-53-365.md")
+2026.12.25 11:56:04 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:04 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:04 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:04 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:04 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:04 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:04 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:11 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:12 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:12 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:14 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:14 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:14 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:16 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:16 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:16 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:19 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:21 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:21 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:21 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:21 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:22 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:22 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:23 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:24 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:24 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:24 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:24 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:25 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:24 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:25 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:28 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:28 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:28 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:29 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:28 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:28 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:28 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:30 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:30 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:30 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:30 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:31 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:31 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:30 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:30 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:31 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:31 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:31 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:31 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:31 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:32 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:33 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:33 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:33 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:33 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:33 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:38 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:38 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:38 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:38 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:39 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:39 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:40 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:41 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:41 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:50 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:50 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:51 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:51 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:52 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:53 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:53 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:54 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:53 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:54 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:56 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:56 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:56:57 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:56:57 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:00 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:00 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:00 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:00 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:00 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:00 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:01 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:01 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:01 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:01 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:01 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:01 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:01 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:01 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:02 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:02 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:02 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:03 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:03 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:05 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:05 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:05 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:05 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:07 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:07 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:07 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:09 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:09 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:09 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:09 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:09 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:10 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:11 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:10 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:11 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:11 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:11 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:11 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:12 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:11 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:11 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:13 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:13 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:13 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:18 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:19 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:19 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:20 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:20 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:20 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:20 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:21 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:21 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:20 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:20 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:20 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:21 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:20 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:20 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:21 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:21 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:21 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:21 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:21 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:22 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:21 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:22 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:21 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:22 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:24 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:24 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:24 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:24 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:25 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:25 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:24 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:25 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:25 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:26 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:26 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:26 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:26 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:28 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:28 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:28 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:28 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:28 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:28 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:28 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:28 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:29 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:30 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:30 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:30 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:30 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:30 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:32 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:32 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:33 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+dic. 25, 2026 11:57:33 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 696
+2026.12.25 11:57:33 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:33 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:33 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:33 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:33 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:32 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:33 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:33 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:34 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:34 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:34 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:34 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:34 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:34 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:35 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:34 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:35 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:36 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:36 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:36 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:35 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:37 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:37 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:37 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:37 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:37 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:37 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+dic. 25, 2026 11:57:37 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 749
+2026.12.25 11:57:37 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:37 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:37 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:38 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:38 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:38 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:38 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:38 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:39 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:39 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:40 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:40 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:40 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:40 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:40 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:40 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:41 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:40 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:41 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:41 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:41 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:41 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:41 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:42 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:42 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:42 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:42 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:43 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:42 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:43 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:42 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:42 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:43 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:43 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:44 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:44 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:44 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:44 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:43 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:44 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:43 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:48 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:48 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:48 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:48 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:48 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:49 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:49 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:49 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:50 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:50 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:51 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:50 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:51 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:52 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:52 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:56 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:56 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:56 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:56 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:56 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:56 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:57 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:56 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:57 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:57 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:57 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:57:57 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:57:57 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:00 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:00 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:01 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:01 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:02 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:02 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:02 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:02 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:02 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:05 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:05 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:05 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:05 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:07 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:08 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:16 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:16 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:17 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:17 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:16 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:18 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:18 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:18 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:19 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:19 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:22 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:22 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:22 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:22 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:22 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:22 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:22 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:22 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:23 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:24 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:24 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:24 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:24 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:25 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:25 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:40 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:40 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:40 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:40 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:40 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:41 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:41 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:42 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:42 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:42 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:42 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+2026.12.25 11:58:42 WARN  Running javac-semanticdb failed for file:///C:/Users/USUARIO/Desktop/inventario_crud/backend/src/main/java/com/example/inventario/Producto.java. Output:
+
+2026.12.25 11:58:51 WARN  no build target for: C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java
+2026.12.25 11:58:51 INFO  no build target found for C:\Users\USUARIO\Desktop\inventario_crud\backend\src\main\java\com\example\inventario\Producto.java. Using fallback presentation compiler.
+dic. 25, 2026 11:58:57 A. M. org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+dic. 25, 2026 11:58:58 A. M. org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
