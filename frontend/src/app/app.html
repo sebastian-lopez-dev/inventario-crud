@@ -1,11 +1,28 @@
 <h1>Inventario</h1>
 
+<form [formGroup]="form" (ngSubmit)="guardar()">
+  <input formControlName="codigo" placeholder="Código" />
+  <input formControlName="nombre" placeholder="Nombre" />
+  <input formControlName="stock" type="number" />
+  <button type="submit" [disabled]="form.invalid">
+    {{ editandoId() === null ? 'Guardar' : 'Actualizar' }}
+  </button>
+  @if (editandoId() !== null) {
+    <button type="button" (click)="limpiar()">Cancelar</button>
+  }
+</form>
+
+@if (error()) {
+  <p>{{ error() }}</p>
+}
+
 <table>
   <thead>
     <tr>
       <th>Código</th>
       <th>Nombre</th>
       <th>Stock</th>
+      <th>Acciones</th>
     </tr>
   </thead>
   <tbody>
@@ -14,6 +31,10 @@
         <td>{{ p.codigo }}</td>
         <td>{{ p.nombre }}</td>
         <td>{{ p.stock }}</td>
+        <td>
+          <button type="button" (click)="editar(p)">Editar</button>
+          <button type="button" (click)="eliminar(p)">Eliminar</button>
+        </td>
       </tr>
     }
   </tbody>

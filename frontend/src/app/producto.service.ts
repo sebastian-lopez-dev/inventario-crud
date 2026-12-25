@@ -18,4 +18,16 @@ export class ProductoService {
     listar() {
         return this.http.get<Producto[]>(this.url);
     }
+
+    crear(producto: Omit<Producto, 'id'>) {
+        return this.http.post<Producto>(this.url, producto);
+    }
+
+    actualizar(id:number,producto: Omit<Producto, 'id'>) {
+        return this.http.put<Producto>(`${this.url}/${id}`, producto);
+    }
+
+    eliminar(id:number) {
+        return this.http.delete<void>(`${this.url}/${id}`);
+    }
 }
