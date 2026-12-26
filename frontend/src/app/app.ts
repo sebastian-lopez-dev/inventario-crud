@@ -30,43 +30,43 @@ export class App {
   }
 
   guardar() {
-  const datos = this.form.getRawValue();
-  const id = this.editandoId();
-  const pedido = id === null
-    ? this.servicio.crear(datos)
-    : this.servicio.actualizar(id, datos);
+    const datos = this.form.getRawValue();
+    const id = this.editandoId();
+    const pedido = id === null
+      ? this.servicio.crear(datos)
+      : this.servicio.actualizar(id, datos);
 
-  pedido.subscribe({
-    next: () => {
-      this.limpiar();
-      this.cargar();
-    },
-    error: (e) => {
-      this.error.set(e.status === 409 ? 'Ese código ya existe' : 'No se pudo guardar');
-    },
-  });
-}
+    pedido.subscribe({
+      next: () => {
+        this.limpiar();
+        this.cargar();
+      },
+      error: (e) => {
+        this.error.set(e.status === 409 ? 'Ese código ya existe' : 'No se pudo guardar');
+      },
+    });
+  }
 
-editar(p: Producto) {
-  this.editandoId.set(p.id);
-  this.form.setValue({ codigo: p.codigo, nombre: p.nombre, stock: p.stock });
-  this.error.set('');
-}
+  editar(p: Producto) {
+    this.editandoId.set(p.id);
+    this.form.setValue({ codigo: p.codigo, nombre: p.nombre, stock: p.stock });
+    this.error.set('');
+  }
 
-eliminar(p: Producto) {
-  if (!confirm(`¿Eliminar ${p.nombre}?`)) return;
-  this.servicio.eliminar(p.id).subscribe({
-    next: () => {
-      this.limpiar();
-      this.cargar();
-    },
-    error: () => this.error.set('No se pudo eliminar'),
-  });
-}
+  eliminar(p: Producto) {
+    if (!confirm(`¿Eliminar ${p.nombre}?`)) return;
+    this.servicio.eliminar(p.id).subscribe({
+      next: () => {
+        this.limpiar();
+        this.cargar();
+      },
+      error: () => this.error.set('No se pudo eliminar'),
+    });
+  }
 
-limpiar() {
-  this.editandoId.set(null);
-  this.form.reset();
-  this.error.set('');
-}
+  limpiar() {
+    this.editandoId.set(null);
+    this.form.reset();
+    this.error.set('');
+  }
 }
